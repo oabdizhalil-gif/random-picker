@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spin the wheel</title>
+    <link rel="stylesheet" href="css_fles/spin_the_wheel.css">
+</head>
+<body>
+    <div id="alert" class="alert hidden">
+        You need at least two names.
+    </div>
+    <div class="container">
+       
+        <div id="results" class="results-style"></div>
+        <label for="names">Add participants:</label><br>
+        <textarea class="text-input" name="nameLine" id="names" placeholder="Write the name"></textarea><br>
+        <button class="my-button" type="button" onclick="randomSelect()">Random picker</button> 
+    </div>
+    
+    <script src="js_code/spin_the_wheel.js"></script>
+</body>
+</html>
